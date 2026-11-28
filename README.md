@@ -37,7 +37,6 @@ TODO: Add a short summary of this module.
 
 - `p6df::modules::databricks::deps()`
 - `p6df::modules::databricks::external::brews()`
-- `p6df::modules::databricks::langs()`
 - `p6df::modules::databricks::mcp()`
 - `words databricks = p6df::modules::databricks::profile::mod()`
 

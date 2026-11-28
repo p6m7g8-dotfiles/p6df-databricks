@@ -22,21 +22,8 @@ p6df::modules::databricks::deps() {
 p6df::modules::databricks::external::brews() {
 
   p6df::core::homebrew::cmd::brew tap databricks/tap
+  p6df::core::homebrew::cmd::brew trust databricks/tap
   p6df::core::homebrew::cli::brew::install databricks
-
-  p6_return_void
-}
-
-######################################################################
-#<
-#
-# Function: p6df::modules::databricks::langs()
-#
-#>
-######################################################################
-p6df::modules::databricks::langs() {
-
-  uv tool install databricks-sql-cli
 
   p6_return_void
 }
